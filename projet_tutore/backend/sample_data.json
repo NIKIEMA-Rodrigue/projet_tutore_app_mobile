@@ -1,0 +1,39 @@
+{
+  "wastecategories": [
+    {
+      "name": "Plastic",
+      "description": "Plastic waste",
+      "icon": "♻️",
+      "color": "#FF6B6B",
+      "points_per_unit": 5
+    },
+    {
+      "name": "Paper",
+      "description": "Paper and cardboard",
+      "icon": "📄",
+      "color": "#FFA500",
+      "points_per_unit": 3
+    },
+    {
+      "name": "Glass",
+      "description": "Glass bottles and containers",
+      "icon": "🍾",
+      "color": "#4ECDC4",
+      "points_per_unit": 4
+    },
+    {
+      "name": "Metal",
+      "description": "Metal and aluminum",
+      "icon": "🔧",
+      "color": "#95A5A6",
+      "points_per_unit": 6
+    },
+    {
+      "name": "Organic",
+      "description": "Organic and biodegradable waste",
+      "icon": "🌿",
+      "color": "#2ECC71",
+      "points_per_unit": 2
+    }
+  ]
+}
